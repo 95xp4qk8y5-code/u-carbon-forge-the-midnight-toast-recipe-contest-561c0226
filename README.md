@@ -1,6 +1,10 @@
 # Soy-Honey Brown-Butter Egg Toast
 
-Entry for the make.fun competition **The Midnight Toast Recipe Contest** (`u-carbon-forge-the-midnight-toast-recipe-contest-561c0226`).
+[![make.fun · u-carbon-forge-the-midnight-toast-recipe-contest-561c0226](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+[![rank](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/95xp4qk8y5-code/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/rank.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+[![reward](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/95xp4qk8y5-code/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/reward.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+
+Entry for the make.fun competition [**The Midnight Toast Recipe Contest**](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226) (`u-carbon-forge-the-midnight-toast-recipe-contest-561c0226`).
 
 ## Overview
 
